@@ -1,0 +1,82 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+body {
+    background-color: #b1a4a498;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.login-box {
+    background: #fff;
+    border-radius: 20px;
+    width: 500px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+img {
+    width: 120px;
+    margin-left: 200px;
+    margin-top: 40px;
+}
+.input {
+    padding: 10px;
+    margin-bottom: 5px;
+    margin-left: 20px;
+}
+.input label {
+    display: block;
+    margin-bottom: 10px;
+    color: #5c5555;
+}
+.input input {
+    width: 450px;
+    height: 50px;
+    border-radius: 7px;
+    border: 0.7px solid #ccc;
+    padding: 5px;
+    font-size: large;
+}
+.options {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+    
+}
+.options input {
+    margin-left: 30px;
+    
+}
+.options label {
+    display: block;
+    font-size: large;
+}
+span {
+    margin-left: 5px;
+}
+.options a{
+    text-decoration: none;
+    color: #008cff;
+    margin-right: 22px;
+    font-size: large;
+}
+button {
+    height: 50px;
+    width: 450px;
+    margin-left: 30px;
+    margin-top: 30px;
+    margin-bottom: 50px;
+    border-radius: 7px;
+    border: 0.7px solid #ccc;
+    background-color: #008cff;
+    color: white;
+    font-size: large;
+}
+button:hover {
+    background-color: white;
+    color: black;
+    transition: 0.5s;
+}
